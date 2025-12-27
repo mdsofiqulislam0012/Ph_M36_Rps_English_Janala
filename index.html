@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Janala</title>
+    <!-- connect daisy ui -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- connect daisy ui -->
+    <!-- font awosome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .active {
+            background-color: #422AD5;
+            color: white;
+        }
+    </style>
+</head>
+
+<body class="max-w-11/12 mx-auto">
+    <!--                               header ster                                -->
+    <header>
+        <nav class="mt-5">
+            <div class="navbar bg-base-100 shadow-sm">
+                <div class="navbar-start">
+                    <div class="dropdown">
+                        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M4 6h16M4 12h8m-8 6h16" />
+                            </svg>
+                        </div>
+                        <ul tabindex="-1"
+                            class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+                            <li><a>FAQ</a></li>
+                            <li><a>Learn</a></li>
+                            <li><a>Logout</a></li>
+                        </ul>
+                    </div>
+                    <a class="btn btn-ghost text-xl">English <span><img class="w-7" src="/assets/logo.png"
+                                alt=""></span><span class="text-sm">জানালা</span></a>
+                </div>
+                <div class="navbar-end hidden lg:flex">
+                    <ul class="flex gap-10 items-center">
+                        <li class="btn border-1 border-[#422AD5] text-[#422AD5]"><a><i
+                                    class="fas fa-question bg-[#422AD5] text-white rounded-full py-1 px-1"></i> FAQ</a>
+                        </li>
+                        <li class="btn border-1 border-[#422AD5] text-[#422AD5]"> <i
+                                class="fas fa-book-open text-[#422AD5]"></i>Learn</li>
+                        <li class="btn border-1 border-[#422AD5] text-[#422AD5]"><a> <i
+                                    class="fas fa-arrow-right-from-bracket"></i>Logout</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <!-- navbar end end end -->
+
+
+
+        <!--             banner section start            -->
+        <section class="mt-10">
+            <div class="grid grid-cols-2 gap-10">
+                <div class="px-3 sm:mt-25">
+                    <h1 class="text-4xl font-bold mb-3"><span class="text-4xl font-bold text-sky-500">English</span> is
+                        Easy!!</h1>
+                    <p>আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের
+                        Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ</p>
+                    <!--               hero input start -->
+                    <div class="mt-5">
+                        <input type="text" placeholder="type your name" class="input input-secondary" /> <br>
+                        <input type="text" placeholder="type your 6digit password"
+                            class="input input-secondary mt-3 mb-3" /> <br>
+                        <button class="btn btn-primary">Get Start</button>
+                    </div>
+                    <!--                hero input end -->
+                </div>
+
+                <!--                  banner image right site -->
+                <div class="flex justify-end">
+                    <img class="w-130" src="/assets/hero-student.png" alt="">
+                </div>
+                <!--                  banner image right site -->
+            </div>
+        </section>
+        <!--             banner section end            -->
+    </header>
+    <!--                                header end                                  -->
+
+
+
+    <!--                                main section star                                  -->
+    <main>
+        <section class="mt-10">
+            <div class="container">
+
+                <!-- 🔴 MARK-1: Lesson Buttons -->
+                <h2 class="text-center text-2xl font-bold"><span class="text-sky-500">Let's</span> Learn Vocabularies
+                </h2>
+                <div class="lesson-btns flex gap-10 justify-center items-center" id="lessonBtns">
+
+                </div>
+
+                <!-- 🔴 MARK-2: Instruction -->
+                <div class="card-area">
+                    <div class="cards grid grid-cols-1 lg:grid-cols-3 gap-5" id="cards">
+
+                    </div>
+                    <div id="errorContainer" class="flex flex-col justify-center items-center">
+
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section>
+            <!-- show details -->
+            <!-- Open the modal using ID.showModal() method -->
+            <!-- <button class="btn" onclick="my_modal_5.showModal()">open modal</button> -->
+            <!-- Open the modal using ID.showModal() method -->
+            <dialog id="my_modal_5" class="modal modal-bottom sm:modal-middle">
+                <div class="modal-box">
+                    <div id="modalContainer">
+
+                    </div>
+
+                    <div class="modal-action">
+                        <form method="dialog">
+                            <!-- if there is a button in form, it will close the modal -->
+                            <button class="btn">Complete</button>
+                        </form>
+                    </div>
+                </div>
+            </dialog>
+            <!-- show details -->
+        </section>
+    </main>
+    <!--                                main section end                                  -->
+
+
+
+
+    <!--                                footer section start                                 -->
+    <footer>
+
+    </footer>
+    <!--                                footer section end                                 -->
+
+
+
+
+
+    <!-- connect index.js -->
+    <script src="/assets/js/index.js"></script>
+</body>
+
+</html>
